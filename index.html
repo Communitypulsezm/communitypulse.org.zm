@@ -17,8 +17,10 @@
 <link href="favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="style.css" rel="stylesheet"/>
 <style>
-#cp-privacy {position:fixed;bottom:1rem;right:1rem;left:1rem;max-width:480px;margin-left:auto;z-index:9999;background:#fff;color:#123e56;border:1px solid #ccd8df;border-radius:12px;padding:18px;box-shadow:0 4px 24px #0003;font:inherit;font-size:14px;line-height:1.5}
-#cp-privacy[hidden]{display:none} #cp-privacy p{margin:0 0 10px} #cp-privacy button,#cp-privacy-settings{font:inherit;cursor:pointer} #cp-privacy button{padding:8px 14px;border:1px solid #123e56;border-radius:6px;background:white;color:#123e56;margin:4px 8px 0 0} #cp-privacy-settings{background:none;border:0;color:inherit;text-decoration:underline;padding:0} #cp-privacy button:focus-visible,#cp-privacy-settings:focus-visible{outline:3px solid #e89b38;outline-offset:3px}
+#cp-privacy{position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#fff;color:#123e56;border-top:1px solid #ccd8df;padding:10px 24px;box-shadow:0 -2px 12px #0001;display:flex;align-items:center;justify-content:center;gap:18px;font:inherit;font-size:14px;line-height:1.4}
+#cp-privacy[hidden]{display:none} #cp-privacy p{margin:0} #cp-privacy .cp-actions{display:flex;gap:8px;flex-shrink:0} #cp-privacy button,#cp-privacy-settings{font:inherit;cursor:pointer} #cp-privacy button{padding:7px 16px;border:1px solid #123e56;border-radius:5px;background:white;color:#123e56} #cp-privacy-settings{background:none;border:0;color:inherit;text-decoration:underline;padding:0} #cp-privacy button:focus-visible,#cp-privacy-settings:focus-visible{outline:3px solid #e89b38;outline-offset:3px}
+#cp-privacy-info{max-width:640px;margin:12px auto;padding:0 16px;font-size:14px} #cp-privacy-info summary{cursor:pointer;text-decoration:underline} #cp-privacy-info a{color:inherit}
+@media(max-width:600px){#cp-privacy{flex-wrap:wrap;gap:8px;padding:10px 14px;text-align:center}}
 </style>
 </head>
 <body>
@@ -94,13 +96,11 @@
 </div></section>
 <section aria-labelledby="contact-title" class="section contact-section" id="contact"><div class="container contact-layout"><div><p class="section-kicker">05 / Contact</p><h2 id="contact-title">Good work begins<br/><span>with a conversation.</span></h2><p>We welcome conversations with communities, public institutions, researchers, civil society organizations and development partners who share an interest in stronger health systems and better health.</p><a class="button button-primary" href="mailto:info@communitypulse.org.zm?subject=Enquiry%20to%20Community%20Pulse">Email Community Pulse <span aria-hidden="true">↗</span></a></div><div class="contact-card"><p class="contact-label">General enquiries and partnerships</p><a class="email-link" href="mailto:info@communitypulse.org.zm">info@communitypulse.org.zm</a><div class="contact-divider"></div><p class="contact-label">Based in</p><p class="contact-value">Lusaka, Zambia</p><div class="contact-divider"></div><p class="contact-label">Official website</p><a class="contact-value web-link" href="https://communitypulse.org.zm/">communitypulse.org.zm</a></div></div></section>
 </main>
-<footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><strong>Community <span>Pulse</span></strong><p>Strong Communities, Better Health</p></div><div class="footer-links"><a href="#home">Back to top ↑</a><a href="mailto:info@communitypulse.org.zm">Contact us</a><button type="button" id="cp-privacy-settings">Analytics preferences</button></div></div><div class="container footer-bottom"><span>© 2026 Community Pulse. All rights reserved.</span><span>A nonprofit organization in Zambia</span></div></footer>
+<footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><strong>Community <span>Pulse</span></strong><p>Strong Communities, Better Health</p></div><div class="footer-links"><a href="#home">Back to top ↑</a><a href="mailto:info@communitypulse.org.zm">Contact us</a><button type="button" id="cp-privacy-settings">Analytics preferences</button></div></div><div class="container footer-bottom"><span>© 2026 Community Pulse. All rights reserved.</span><span>A nonprofit organization in Zambia</span></div><details id="cp-privacy-info"><summary>Privacy information</summary><p>With your permission, Community Pulse uses Google Analytics and optional cookies to understand website visits, approximate location and engagement. Google processes this information and may process it outside Zambia. We do not use analytics for advertising. You can decline or change your choice at any time using Analytics preferences in the footer.</p><p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google privacy policy</a></p></details></footer>
 <script defer="" src="script.js"></script>
 <aside id="cp-privacy" aria-label="Analytics privacy preferences" hidden>
-<p><strong>Your privacy</strong></p>
-<p>With your permission, Community Pulse uses Google Analytics and optional cookies to understand website visits, approximate location and engagement. Google processes this information and may process it outside Zambia. We do not use analytics for advertising. You can decline or change your choice at any time using Analytics preferences in the footer.</p>
-<p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google privacy policy</a></p>
-<button type="button" id="cp-accept">Accept analytics</button><button type="button" id="cp-decline">Decline analytics</button>
+<p>This website uses optional cookies to improve your experience.</p>
+<div class="cp-actions"><button type="button" id="cp-decline">Decline</button><button type="button" id="cp-accept">Accept</button></div>
 </aside>
 <script>
 (function(){
